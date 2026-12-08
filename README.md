@@ -4,9 +4,15 @@ A small frontend UI experiment featuring cursor-reactive glowing button borders 
 
 ## Visual preview
 
-![Illustrative preview of CursorFX hover and pressed states](preview/glow-effect.svg)
+![CursorFX animated hover demonstration](screenshots/cursor-demo.gif)
 
-*Illustration based on the project’s source code, not a browser screenshot.*
+### Interaction states
+
+| Default | Cursor hover |
+| --- | --- |
+| ![Default button appearance](screenshots/default.webp) | ![Cursor-reactive glow](screenshots/hover.webp) |
+
+The screenshots and animated preview were captured from the supplied browser screen recording.
 
 ## Features
 
@@ -30,7 +36,8 @@ Download or clone the repository, then open `index.html` in a modern browser. Mo
 - `style.css` — gradients, glow and layout
 - `script.js` — pointer coordinate tracking
 - `preview/glow-effect.svg` — illustrated interaction states
+- `screenshots/` — recorded interaction previews
 
 ## Status and credits
 
-The original supplied UI has been retained with small improvements to baseline text contrast, focus styling, touch behavior and spacing. JavaScript syntax and isolated pointer-coordinate tests passed. Full browser visual testing remains pending. Original source attribution and redistribution license have not been verified; credit any tutorial or third-party source before publishing.
+The original supplied UI has been retained with small improvements to baseline text contrast, focus styling, touch behavior and spacing. JavaScript syntax and isolated pointer-coordinate tests passed. The supplied desktop recording demonstrates pointer-reactive glow. Comprehensive browser and accessibility testing remains pending. Original source attribution and redistribution license have not been verified; credit any tutorial or third-party source before publishing.
